@@ -1,0 +1,13 @@
+{
+  "KPackageStructure": "KWin/Script",
+  "KPlugin": {
+    "Id": "stage-shelf",
+    "Name": "Stage Shelf",
+    "Description": "Switch groups of windows from a shelf of previews. Show with Meta+Ctrl+S.",
+    "Icon": "preferences-system-windows",
+    "Version": "1.21",
+    "License": "GPL-3.0-or-later",
+    "EnabledByDefault": true
+  },
+  "X-Plasma-API": "declarativescript"
+}

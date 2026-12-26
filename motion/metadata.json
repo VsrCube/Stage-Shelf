@@ -1,0 +1,16 @@
+{
+    "KPackageStructure":"KWin/Effect",
+    "KPlugin":{
+        "Name":"Stage Shelf Motion",
+        "Id":"stage-shelf-motion",
+        "Version":"1.1",
+        "Description":"Switch windows during drags and animate Stage Shelf previews and Meta+S trips to the dock. Use KDE Squash for regular minimization.",
+        "Category":"Appearance",
+        "EnabledByDefault":false,
+        "Icon":"preferences-system-windows",
+        "License":"GPL-2.0-or-later"
+    },
+    "X-KDE-Ordering":60,
+    "X-KWin-Exclusive-Category":"minimize",
+    "X-Plasma-API":"javascript"
+}

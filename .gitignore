@@ -1,0 +1,16 @@
+# Local native builds
+/desktop-click/build/
+/drag-guard/build/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editor and desktop files
+.idea/
+.vscode/
+*~
+.DS_Store
+.directory
+*.log

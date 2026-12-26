@@ -1,0 +1,9 @@
+{
+  "KPlugin": {
+    "Name": "Stage Shelf Desktop Reveal",
+    "Description": "Glide the current window group to the shelf or restore it",
+    "Icon": "user-desktop",
+    "Version": "0.6",
+    "License": "GPL-3.0-or-later"
+  }
+}

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Show Stage Shelf
+Comment=Show the Stage Shelf window groups
+Keywords=Stage Manager;Windows;Shelf;
+Exec=/usr/bin/qdbus6 org.kde.kglobalaccel /component/kwin org.kde.kglobalaccel.Component.invokeShortcut StageShelfToggle
+Icon=preferences-system-windows
+Terminal=false
+StartupNotify=false
+Categories=Utility;Qt;KDE;
